@@ -85,7 +85,9 @@ env:
   # Path to the Dockerfile and the build context, relative to the repository root. Change
   # these if yours differ. Other `docker build` options go in the "Build and push the
   # image" step below.
-  DOCKERFILE: .incubator/app.Dockerfile
+  # On this branch only: the production patch image (see the file's header). main builds
+  # .incubator/app.Dockerfile.
+  DOCKERFILE: .incubator/prod-patch.Dockerfile
   BUILD_CONTEXT: .
   # How long to wait, in seconds, for the new container to start and pass its health check
   # before failing the run. A normal start takes about a minute, but after a deploy whose
