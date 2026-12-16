@@ -211,7 +211,7 @@ WSGI servers like `gunicorn` require the python module to be installed on the sy
 gunicorn "openapi_server.__main__:create_app()"
 ```
 
-`gunicorn` can communicate over a network socket or a unix socket. See the [gunicorn deploy](https://docs.gunicorn.org/en/latest/deploy.html) documentation for options.
+`gunicorn` can communicate over a network socket or a unix socket. See the [gunicorn deploy](https://gunicorn.org/deploy/) documentation for options.
 
 ### Deployment
 
